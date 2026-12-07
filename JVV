@@ -1,0 +1,13 @@
+# AdGuard-Home-allowlist-jvv
+Allow list JVV
+######################################################################
+#
+@@||tracker.torrent.eu.org^$important
+@@||open.stealth.si^$important
+@@||tracker.zer0day.to^$important
+@@||coppersurfer.tk^$important
+@@||www.qbittorrent.org^$important
+@@||dht.transmissionbt.com^$important
+@@||router.bt.ouinet.work^$important
+#
+######################################################################
